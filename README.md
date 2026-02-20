@@ -6,7 +6,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/maria-eduarda-cagy/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white"/></a>
   <a href="https://mariacagy.com.br"><img src="https://img.shields.io/badge/Portfolio-111111?logo=vercel&logoColor=white"/></a>
-  <a href="mailto:contato@mariacagy.com.br"><img src="https://img.shields.io/badge/Email-Contact-374151"/></a>
+  <a href="mailto:mariaeduardacs@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-374151"/></a>
 </p>
 
 ---
