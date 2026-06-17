@@ -1,6 +1,6 @@
 <h1 align="center">Maria Eduarda Cagy</h1>
 <p align="center">
-  Front-End Engineer • React / Next.js / TypeScript • Product & Automation Mindset
+  Software Engineer • Front-End + Data/AI • Python / SQL / React / TypeScript
 </p>
 
 <p align="center">
@@ -22,6 +22,35 @@ Hands-on with full product cycles: interface development, backend integrations, 
 - Performance and maintainability
 - Product-oriented problem solving
 - Automation and data integration
+
+---
+
+**Current Focus**
+
+I am currently building a data science portfolio focused on:
+
+- Python for data analysis
+- SQL and relational databases
+- pandas, numpy, matplotlib, and scikit-learn
+- Power BI dashboards
+- Machine learning fundamentals
+- Prompt engineering and AI-assisted analysis
+
+### Main portfolio project in progress:
+
+**Football Player Performance Analytics**
+
+Data science project using a public football dataset to analyze player performance, create per-90 metrics, segment player profiles with clustering, and build a Power BI dashboard for scouting-style insights.
+
+**Planned scope**
+
+- Data cleaning and exploratory analysis with pandas
+- Feature engineering with performance metrics per 90 minutes
+- Player clustering with K-Means
+- Dashboard in Power BI
+- AI-generated scouting summaries using prompt engineering
+
+**Stack:** Python, pandas, numpy, matplotlib, scikit-learn, Power BI, Git/GitHub
 
 ---
 
@@ -70,34 +99,6 @@ Frontend game-logic study focused on animation timing and collision systems.
 
 ---
 
-### 4) NubbleApp (In Progress)
-**Link:** [Repository](https://github.com/maria-eduarda-cagy/NubbleApp)
-
-React Native project centered on reusable UI architecture and design system foundations.
-
-**Current scope**
-- Reusable component primitives (`Button`, `Text`, `Box`, `Icon`)
-- Theming and token-based styling
-- Mobile UI foundation (login/register flows)
-
-**Stack:** React Native, TypeScript, @shopify/restyle, react-native-svg
-
----
-
-### 5) Clone TabNews (In Progress)
-**Link:** [Repository](https://github.com/maria-eduarda-cagy/clone-tabnews)
-
-Ongoing full-stack study project inspired by TabNews architecture.
-
-**Implemented**
-- Next.js base setup
-- Initial module + test coverage with Jest
-
-**Planned**
-- Auth, posts/comments, voting, backend/database integration
-
----
-
 ## Technical Stack
 
 **Frontend:** React, Next.js, TypeScript, Tailwind  
@@ -109,12 +110,7 @@ Ongoing full-stack study project inspired by TabNews architecture.
 
 ## 📈 GitHub Metrics
 
-<p align="center">
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=maria-eduarda-cagy&theme=github_dark"
-    alt="Profile details"
-  />
-</p>
+* Most of my public work reflects my background in Front-End Engineering, while my current portfolio is expanding into Python, SQL, data analysis, machine learning fundamentals, and AI-assisted analytics.
 
 <p align="center">
   <img
@@ -127,25 +123,16 @@ Ongoing full-stack study project inspired by TabNews architecture.
   />
 </p>
 
-<p align="center">
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=maria-eduarda-cagy&theme=github_dark"
-    alt="Stats"
-  />
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=maria-eduarda-cagy&theme=github_dark&utcOffset=-3"
-    alt="Productive time"
-  />
-</p>
-
-
 ---
 
 ## Availability
 
 Open to remote and international opportunities, especially roles involving:
-- Front-End focused Engineering
+- Junior Data Scientist
+- Data Analyst / Analytics roles
+- Software Engineering for Data/AI products
 - Full-stack collaboration with modern web stacks
+- Front-end roles with strong product, data, and automation context
 
 ---
 
