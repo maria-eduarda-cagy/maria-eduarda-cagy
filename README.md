@@ -1,6 +1,6 @@
 <h1 align="center">Maria Eduarda Cagy</h1>
 <p align="center">
-  Software Engineer • Front-End + Data/AI • Python / SQL / React / TypeScript
+  Full Stack Developer • Front-End focused • React / Next.js / TypeScript / Python
 </p>
 
 <p align="center">
@@ -11,86 +11,76 @@
 
 ---
 
-## Professional Summary
+## About
 
-Front-End Engineer focused on building scalable digital products with strong UX foundations, clean architecture, and measurable impact.  
-Hands-on with full product cycles: interface development, backend integrations, data workflows, and production delivery.
+Full Stack Developer with 3 years of professional experience, focused on front-end engineering with React.js, Next.js and TypeScript, and comfortable extending into APIs, databases and Python automation.
 
-**Core strengths**
-- Scalable front-end architecture (React/Next.js)
-- Type-safe development with TypeScript
-- Performance and maintainability
-- Product-oriented problem solving
-- Automation and data integration
+I work remotely with a US product team, collaborating daily in English across product, design, backend and data. I like owning features end to end — from translating a design to shipping the API integration and the error states nobody remembers to build.
+
+Based in Rio de Janeiro, Brazil (UTC-3).
 
 ---
 
-**Current Focus**
+## Experience
 
-I am currently building a data science portfolio focused on:
+**Full Stack Developer** — Voting Buddy (United States, remote) · Sep 2024 – present
 
-- Python for data analysis
-- SQL and relational databases
-- pandas, numpy, matplotlib, and scikit-learn
-- Power BI dashboards
-- Machine learning fundamentals
-- Prompt engineering and AI-assisted analysis
-
-### Main portfolio project in progress:
-
-**Football Player Performance Analytics**
-
-Data science project using a public football dataset to analyze player performance, create per-90 metrics, segment player profiles with clustering, and build a Power BI dashboard for scouting-style insights.
-
-**Planned scope**
-
-- Data cleaning and exploratory analysis with pandas
-- Feature engineering with performance metrics per 90 minutes
-- Player clustering with K-Means
-- Dashboard in Power BI
-- AI-generated scouting summaries using prompt engineering
-
-**Stack:** Python, pandas, numpy, matplotlib, scikit-learn, Power BI, Git/GitHub
+- Build and maintain the product frontend in React and TypeScript, including a shared component library used across 20 features — cutting duplicated UI code and keeping the interface consistent as the product grew.
+- Own the address-based search flow (ElectorMap / Downballot Finder) end to end: UI, API integration, and the loading, empty and error states behind it.
+- Automated internal data-processing workflows in Python, replacing a manual one-by-one lookup of politician records and saving roughly 10 hours per week.
+- Represented the company at Web Summit 2025 and 2026, presenting AI/ML civic tech to international stakeholders.
 
 ---
 
 ## Selected Projects
 
-### 1) Orbis Finance (Production)
-**Links:** [Live](https://orbisfinance.mariacagy.com.br) • [Repository](https://github.com/maria-eduarda-cagy/orbis-finance)
+### Orbis Finance — *production*
 
-Personal finance platform built to replace spreadsheet workflows with structured dashboards and automation.
+[Live](https://orbisfinance.mariacagy.com.br) · [Repository](https://github.com/maria-eduarda-cagy/orbis-finance)
 
-**Highlights**
+Personal finance platform that replaces spreadsheet workflows with structured dashboards and automation.
+
 - Monthly and daily financial dashboards
 - CSV import pipeline for card statements
-- Telegram due-date notifications with action flow
+- Scheduled due-date notifications with an action flow
 - Authentication and row-level security per user
 
-**Stack:** Next.js (App Router), TypeScript, Tailwind, TanStack Query, Supabase (Postgres/Auth/RLS/Edge Functions/Scheduler)
+**Stack:** Next.js (App Router), TypeScript, Tailwind, TanStack Query, Supabase (Postgres / Auth / RLS / Edge Functions / Scheduler)
 
 ---
 
-### 2) WHV Checker (Production Automation)
-**Links:** [Worker Endpoint](https://whv-checker.onrender.com/check) • [Repository](https://github.com/maria-eduarda-cagy/whv-checker)
+### District Lookup Tool — *self-initiated*
 
-Automation service that monitors Australian WHV 462 status and sends Telegram alerts on relevant status transitions.
+I noticed a gap in address-to-district lookup and built a solution on my own initiative, using only public government geospatial data.
 
-**Highlights**
-- Reliable parsing and state transition detection
+- Resolves an address to its legislative districts
+- Renders district boundaries on an interactive map
+- Generates a sample ballot of elected offices
+
+**Stack:** Vanilla JS, Leaflet, PostGIS, Supabase, Python
+
+---
+
+### WHV Checker — *production automation*
+
+[Worker endpoint](https://whv-checker.onrender.com/check) · [Repository](https://github.com/maria-eduarda-cagy/whv-checker)
+
+Automation service that monitors a government status page and sends alerts on relevant state transitions.
+
+- Reliable parsing and state-transition detection
 - Deduplication strategy to avoid repeated alerts
 - Multi-scheduler execution (Supabase + GitHub Actions)
 
-**Stack:** Python, FastAPI, BeautifulSoup, requests, Supabase, Telegram Bot API, Docker
+**Stack:** Python, FastAPI, BeautifulSoup, Supabase, Telegram Bot API, Docker
 
 ---
 
-### 3) Mario Game Project (Live)
-**Links:** [Live](https://game.mariacagy.com.br) • [Repository](https://github.com/maria-eduarda-cagy/mario-game-project)
+### Web Game — *live*
 
-Frontend game-logic study focused on animation timing and collision systems.
+[Live](https://game.mariacagy.com.br) · [Repository](https://github.com/maria-eduarda-cagy/mario-game-project)
 
-**Highlights**
+Front-end study of animation timing and collision systems.
+
 - Game loop with `requestAnimationFrame`
 - Collision detection and scoring
 - Responsive controls (keyboard, click, touch)
@@ -99,45 +89,22 @@ Frontend game-logic study focused on animation timing and collision systems.
 
 ---
 
-## Technical Stack
+## Tech Stack
 
-**Frontend:** React, Next.js, TypeScript, Tailwind  
-**Backend/Data:** Supabase, PostgreSQL, Python, FastAPI  
-**Mobile:** React Native  
-**Tooling:** Git, Docker, Vercel, Jest
-
----
-
-## 📈 GitHub Metrics
-
-* Most of my public work reflects my background in Front-End Engineering, while my current portfolio is expanding into Python, SQL, data analysis, machine learning fundamentals, and AI-assisted analytics.
-
-<p align="center">
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=maria-eduarda-cagy&theme=github_dark"
-    alt="Repos per language"
-  />
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=maria-eduarda-cagy&theme=github_dark"
-    alt="Most commit language"
-  />
-</p>
+**Front-end:** React, Next.js, TypeScript, JavaScript (ES6+), HTML5, CSS3, Tailwind
+**Back-end & data:** Node.js, Python, FastAPI, PostgreSQL, Supabase, Strapi
+**Tooling:** Git, Docker, Vite, Vercel, GitHub Actions
 
 ---
 
-## Availability
+## Currently learning
 
-Open to remote and international opportunities, especially roles involving:
-- Junior Data Scientist
-- Data Analyst / Analytics roles
-- Software Engineering for Data/AI products
-- Full-stack collaboration with modern web stacks
-- Front-end roles with strong product, data, and automation context
+Python for data analysis — pandas, numpy, scikit-learn — and building a football player performance analytics project with per-90 metrics, K-Means clustering and a Power BI dashboard. *(In progress.)*
 
 ---
 
-## Contact
+## Open to
 
-- Portfolio: https://mariacagy.com.br  
-- LinkedIn: https://www.linkedin.com/in/maria-eduarda-cagy/  
-- GitHub: https://github.com/maria-eduarda-cagy
+Remote and international opportunities as a **Front-End** or **Full Stack Developer**, especially product teams working with React/Next.js, and roles where data and automation are part of the job.
+
+**Contact:** [Portfolio](https://mariacagy.com.br) · [LinkedIn](https://www.linkedin.com/in/maria-eduarda-cagy/) · mariaeduardacs@gmail.com
